@@ -1,6 +1,6 @@
 {
-  "name": "とぬスケジュール",
-  "short_name": "とぬスケジュール",
+  "name": "配信スケジュール",
+  "short_name": "配信スケジュール",
   "description": "Googleカレンダーの予定から一週間の配信スケジュール画像をつくるアプリ",
   "lang": "ja",
   "start_url": "./",

@@ -1,5 +1,5 @@
-// とぬスケジュール：電波がなくてもアプリを開けるようにするための仕組み
-const CACHE = 'tonu-schedule-v1';
+// 配信スケジュール：電波がなくてもアプリを開けるようにするための仕組み
+const CACHE = 'haishin-schedule-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
